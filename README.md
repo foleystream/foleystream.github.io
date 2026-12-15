@@ -1,6 +1,6 @@
 # FoleyStream: Real-Time Streaming Audio Generation for Long Videos
 
-- **Project page:** https://junpan19-new.github.io/FoleyStream/
+- **Project page:** https://foleystream.github.io/
 - **Paper:** [arXiv:2612.12604](https://arxiv.org/abs/2612.12604)
 
 Mengmeng Ge, Takashi Isobe, Weinong Wang, Dong Zhou, Dong Li, Emad Barsoum
